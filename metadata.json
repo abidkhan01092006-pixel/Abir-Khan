@@ -1,0 +1,7 @@
+{
+  "name": "AI Multimedia and Chat Suite",
+  "description": "An all-in-one AI suite featuring a Bangla Grammar Expert, a Complex Query solver, Image and Video generation/editing studios, and a real-time Live Conversation agent.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
